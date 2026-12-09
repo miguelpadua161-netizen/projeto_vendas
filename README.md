@@ -32,3 +32,17 @@ python analise_vendas.py
 - O que a função `fillna()` faz e por que é necessário guardar o resultado.
 - A diferença entre `size()` e `sum()`.
 - Por que o `groupby()` precisa de uma função de agregação no final.
+
+
+## Gráficos
+
+### Total de vendas por cidade
+![Total de vendas por cidade](vendas_por_cidade.png)
+
+### Média de valor por produto
+![Média de valor por produto](Media_por_produto.png)
+
+### Distribuição dos valores
+Os três grupos correspondem aos três produtos (Camisa, Calça e Tênis).
+
+![Histograma dos valores](histograma_de_valores.png)
